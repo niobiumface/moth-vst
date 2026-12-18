@@ -2,6 +2,8 @@
 
 Chorus, flanger and phaser in one plugin, with moths circling a lantern as its interface: every voice is a moth, and its place on the orbit is that voice's real LFO phase. 1–6 voices, rate 0.02–10 Hz, feedback from −95 to +95 % – push it high and the moths spiral into the flame and burn. Live response panel and 12 factory presets from LANTERN GLOW to DEATHS HEAD.
 
+<img src="docs/screenshot.png" alt="Moth plugin window" width="720">
+
 Free VST3 effect for Windows by [n-f.pro](https://n-f.pro/tools/moth/). Requirements: Windows 10/11 x64; 64-bit DAW with VST3 support or the Standalone x64 executable; Built with C++20 & JUCE · DSP unit test (dsp_test) in the repository.
 
 ## Download
